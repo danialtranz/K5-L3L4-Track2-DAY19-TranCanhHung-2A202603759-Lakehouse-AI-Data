@@ -6,7 +6,7 @@
 - MSSV: 2A202603759
 - Lớp: L3B
 - Repo bài nộp: https://github.com/danialtranz/K5-L3L4-Track2-DAY19-TranCanhHung-2A202603759-Lakehouse-AI-Data
-- Commit được nộp: `7acd1e3` (`Complete Lab 19 core and stretch with evidence and personal report.`)
+- Commit được nộp: nhánh `main` — code/bằng chứng `7acd1e3`; báo cáo hoàn thiện (Lớp L3B) trên tip hiện tại
 - Python, hệ điều hành và phiên bản dependency thực tế: Python 3.12.15 · Windows 10 (build 26300) · numpy 2.0.2 · pytest 8.4.2
 
 ## 2. Tóm tắt cách làm
